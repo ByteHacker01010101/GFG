@@ -1,0 +1,7 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/split-into-subsequences/1">Split into Sorted Subsequences</a></h2><h3>Difficulty Level : Difficulty: Medium</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 18px;">Given an <strong>arr</strong>[] of integers, partition the array into the minimum number of subsequences such that every subsequence is strictly decreasing.&nbsp;</span><span style="font-size: 18px;">Return the minimum number of subsequences required. </span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><span style="font-size: 18px;"><strong>Input: </strong>arr[] = [3, 5, 1, 2]
+<strong>Output: </strong>2<strong>
+Explanation: </strong>We partition the array into two strictly decreasing subsequences: [3, 1] and [5, 2].</span>
+</pre><pre><span style="font-size: 18px;"><strong>Input: </strong>arr[] = [3, 3, 3]
+<strong>Output: </strong>3<strong>
+Explanation: </strong>Since the subsequences must be strictly decreasing, no two equal elements can belong to the same subsequence. Therefore, three subsequences are required: [3], [3] and [3].</span>
+</pre></div><p><span style=font-size:18px><strong>Company Tags : </strong><br><code>Google</code>&nbsp;<br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Set</code>&nbsp;<code>Dynamic Programming</code>&nbsp;<code>Greedy</code>&nbsp;
